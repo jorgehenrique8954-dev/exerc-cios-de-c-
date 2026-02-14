@@ -1,0 +1,14 @@
+C:\Users\jorge\OneDrive\Desktop\jorge ds\exercicio 7\exercicio 7\bin\Debug\net10.0\exercicio 7.exe
+C:\Users\jorge\OneDrive\Desktop\jorge ds\exercicio 7\exercicio 7\bin\Debug\net10.0\exercicio 7.deps.json
+C:\Users\jorge\OneDrive\Desktop\jorge ds\exercicio 7\exercicio 7\bin\Debug\net10.0\exercicio 7.runtimeconfig.json
+C:\Users\jorge\OneDrive\Desktop\jorge ds\exercicio 7\exercicio 7\bin\Debug\net10.0\exercicio 7.dll
+C:\Users\jorge\OneDrive\Desktop\jorge ds\exercicio 7\exercicio 7\bin\Debug\net10.0\exercicio 7.pdb
+C:\Users\jorge\OneDrive\Desktop\jorge ds\exercicio 7\exercicio 7\obj\Debug\net10.0\exercicio 7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jorge\OneDrive\Desktop\jorge ds\exercicio 7\exercicio 7\obj\Debug\net10.0\exercicio 7.AssemblyInfoInputs.cache
+C:\Users\jorge\OneDrive\Desktop\jorge ds\exercicio 7\exercicio 7\obj\Debug\net10.0\exercicio 7.AssemblyInfo.cs
+C:\Users\jorge\OneDrive\Desktop\jorge ds\exercicio 7\exercicio 7\obj\Debug\net10.0\exercicio 7.csproj.CoreCompileInputs.cache
+C:\Users\jorge\OneDrive\Desktop\jorge ds\exercicio 7\exercicio 7\obj\Debug\net10.0\exercicio 7.dll
+C:\Users\jorge\OneDrive\Desktop\jorge ds\exercicio 7\exercicio 7\obj\Debug\net10.0\refint\exercicio 7.dll
+C:\Users\jorge\OneDrive\Desktop\jorge ds\exercicio 7\exercicio 7\obj\Debug\net10.0\exercicio 7.pdb
+C:\Users\jorge\OneDrive\Desktop\jorge ds\exercicio 7\exercicio 7\obj\Debug\net10.0\exercicio 7.genruntimeconfig.cache
+C:\Users\jorge\OneDrive\Desktop\jorge ds\exercicio 7\exercicio 7\obj\Debug\net10.0\ref\exercicio 7.dll

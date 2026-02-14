@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jorge\\OneDrive\\Desktop\\jorge ds\\exercicio 8\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{006476AB-34D0-4DE6-A224-28BB94301507}|exercicio 8\\exercicio 8.csproj|c:\\users\\jorge\\onedrive\\desktop\\jorge ds\\exercicio 8\\exercicio 8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{006476AB-34D0-4DE6-A224-28BB94301507}|exercicio 8\\exercicio 8.csproj|solutionrelative:exercicio 8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jorge\\OneDrive\\Desktop\\jorge ds\\exercicio 8\\exercicio 8\\Program.cs",
+              "RelativeDocumentMoniker": "exercicio 8\\Program.cs",
+              "ToolTip": "C:\\Users\\jorge\\OneDrive\\Desktop\\jorge ds\\exercicio 8\\exercicio 8\\Program.cs",
+              "RelativeToolTip": "exercicio 8\\Program.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAkwDUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T15:53:55.845Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
